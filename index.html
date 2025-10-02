@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Analyze URLs for potential phishing attempts and security threats">
+    <meta name="author" content="Ali Baobaid">
+    <title>Phishing Link Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🛡️ Phishing Link Detector</h1>
+            <p>Analyze URLs for potential security threats</p>
+        </header>
+
+        <main class="content">
+            <section class="input-section">
+                <div class="input-group">
+                    <input type="text" 
+                           id="urlInput" 
+                           placeholder="Enter URL to analyze (e.g., https://example.com)"
+                           aria-label="URL input">
+                    <button onclick="analyzeURL()" aria-label="Analyze URL">Analyze</button>
+                </div>
+            </section>
+
+            <section id="results" class="results">
+                <div id="riskBadge"></div>
+                
+                <div class="score-bar">
+                    <div id="scoreBar" class="score-fill"></div>
+                </div>
+
+                <article class="analysis-card">
+                    <h3><span class="icon">🔍</span> URL Breakdown</h3>
+                    <div id="urlBreakdown" class="url-breakdown"></div>
+                </article>
+
+                <article class="analysis-card">
+                    <h3><span class="icon">⚠️</span> Security Findings</h3>
+                    <div id="findings"></div>
+                </article>
+
+                <article class="analysis-card">
+                    <h3><span class="icon">📊</span> Detailed Analysis</h3>
+                    <div id="detailedAnalysis"></div>
+                </article>
+
+                <aside class="tips-section">
+                    <h3>🎯 Safety Tips</h3>
+                    <ul>
+                        <li>Always check the domain name carefully for misspellings</li>
+                        <li>Look for HTTPS and a padlock icon in legitimate sites</li>
+                        <li>Be suspicious of URLs with excessive subdomains</li>
+                        <li>Hover over links before clicking to see the actual URL</li>
+                        <li>Be wary of shortened URLs from unknown sources</li>
+                        <li>Never enter sensitive information on suspicious sites</li>
+                    </ul>
+                </aside>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 Ali Baobaid | For educational purposes only</p>
+        </footer>
+    </div>
+
+    <script src="analyzer.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
